@@ -11,6 +11,7 @@ GPU dithering · real retro palettes · perceptual colour matching · crisp expo
 [![CI](https://github.com/pronzzz/mozzaic/actions/workflows/ci.yml/badge.svg)](https://github.com/pronzzz/mozzaic/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Live demo](https://img.shields.io/badge/demo-mozzaic.vercel.app-ff5d8f.svg)](https://mozzaic.vercel.app)
+[![Buy me a coffee](https://img.shields.io/badge/Buy_me_a_coffee-ffdd00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/navz.co)
 
 [**Open the app →**](https://mozzaic.vercel.app)
 
@@ -189,3 +190,5 @@ Any browser with WebGL2: current Chrome, Edge, Firefox and Safari (15+). Copying
 ## License
 
 [MIT](LICENSE)
+
+If Mozzaic is useful to you, you can [buy me a coffee](https://buymeacoffee.com/navz.co).

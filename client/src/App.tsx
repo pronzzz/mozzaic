@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { ExportPanel } from './components/ExportPanel';
-import { IconCamera, IconCompare, IconGithub, IconGrid, IconKeyboard, IconOpen, IconSparkle, IconUpload, Logo } from './components/Icons';
+import { IconCamera, IconCoffee, IconCompare, IconGithub, IconGrid, IconKeyboard, IconOpen, IconSparkle, IconUpload, Logo } from './components/Icons';
 import { Inspector } from './components/Inspector';
 import { ServerPanel } from './components/ServerPanel';
 import { Viewport } from './components/Viewport';
@@ -327,6 +327,9 @@ export default function App() {
           </button>
           <a className="icon-btn hide-sm" href="https://github.com/pronzzz/mozzaic" target="_blank" rel="noreferrer" title="Source on GitHub">
             <IconGithub />
+          </a>
+          <a className="icon-btn" href="https://buymeacoffee.com/navz.co" target="_blank" rel="noopener noreferrer" title="Buy me a coffee" aria-label="Buy me a coffee">
+            <IconCoffee />
           </a>
         </div>
         <input
